@@ -1,0 +1,6 @@
+{
+  "name": "Nurul Qolbi",
+  "description": "Aplikasi Al-Qur'an, Doa Harian, Waktu Sholat dengan Notifikasi Adzan Otomatis, Murottal Qari Internasional, Kalender Hijriah & Masehi, serta Widget Layar Utama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

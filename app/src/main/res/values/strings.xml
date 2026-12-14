@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Nurul Qolbi</string>
+    <string name="app_subtitle">Al-Qur\'an, Doa &amp; Jadwal Sholat</string>
+    <string name="widget_description">Jadwal sholat harian, hitung mundur waktu sholat berikutnya, serta tanggal Hijriah dan Masehi.</string>
+    <string name="channel_adzan_name">Notifikasi Adzan Otomatis</string>
+    <string name="channel_adzan_desc">Pengingat waktu sholat wajib Subuh, Dzuhur, Ashar, Maghrib, dan Isya beserta suara adzan.</string>
+    <string name="channel_murottal_name">Pemutar Audio Murottal</string>
+    <string name="channel_murottal_desc">Kontrol pemutaran audio murottal Al-Qur\'an dari qari internasional.</string>
+    <string name="error_network_quran">Tidak dapat memuat ayat dari server. Periksa koneksi internet Anda.</string>
+    <string name="permission_location_rationale">Izin lokasi diperlukan untuk menghitung jadwal sholat dan arah kiblat yang akurat sesuai posisi Anda.</string>
+    <string name="permission_notification_rationale">Izin notifikasi diperlukan agar pengingat waktu sholat dan suara adzan otomatis dapat muncul tepat waktu.</string>
+</resources>
